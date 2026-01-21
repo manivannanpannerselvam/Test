@@ -1,0 +1,80 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "before": [
+          {
+            "result": {
+              "duration": 39322458,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberHook.checkReporterRunning(Scenario)"
+            }
+          },
+          {
+            "result": {
+              "duration": 45954667,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberHook.initializeFramework()"
+            }
+          }
+        ],
+        "line": 24,
+        "name": "Verify the Fitness Play items",
+        "description": "",
+        "id": "verify-login-functionality--todos;verify-the-fitness-play-items",
+        "after": [
+          {
+            "result": {
+              "duration": 29125,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberHook.baseState()"
+            }
+          },
+          {
+            "result": {
+              "duration": 250916,
+              "status": "passed"
+            },
+            "match": {
+              "location": "CucumberHook.afterTest(Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 584541584,
+              "status": "passed"
+            },
+            "line": 25,
+            "name": "Execute the Fitness cms data",
+            "match": {
+              "location": "ContactUs.verifyFitnessCMS()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      }
+    ],
+    "name": "Verify login functionality  todos",
+    "description": "",
+    "id": "verify-login-functionality--todos",
+    "keyword": "Feature",
+    "uri": "features/WebApplicatioN_Feature/login.feature",
+    "tags": [
+      {
+        "line": 1,
+        "name": "@TestWeb"
+      }
+    ]
+  }
+]
